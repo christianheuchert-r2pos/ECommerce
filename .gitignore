@@ -1,0 +1,22 @@
+# Environment
+.env
+*.local
+
+# Backend
+backend/bin/
+backend/server
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# Uploads (runtime media)
+uploads/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
