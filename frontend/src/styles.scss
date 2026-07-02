@@ -1,19 +1,63 @@
-/* Minimalist design system: one accent color, system fonts, subtle borders. */
+/* Minimalist design system: coral accent, warm neutrals, system fonts, subtle borders.
+   Palette per docs coral style guide — all pairings WCAG 2.1 AA in their stated roles. */
 
 :root {
+  /* Coral — brand scale */
+  --coral-50: #fff4f0;
+  --coral-100: #ffe5dc;
+  --coral-200: #ffcbba;
+  --coral-300: #ffa88c;
+  --coral-400: #ff8a64;
+  --coral-500: #ff7050; /* expressive — ink text only, never white */
+  --coral-600: #e0512f;
+  --coral-700: #c7431f; /* interactive — AA with white text */
+  --coral-800: #a2371f;
+  --coral-900: #7e2b18;
+
+  /* Warm neutrals */
+  --neutral-50: #faf9f7;
+  --neutral-100: #f3f1ee;
+  --neutral-200: #e7e4df;
+  --neutral-300: #d3cfc8;
+  --neutral-400: #a8a39b;
+  --neutral-500: #7c776f; /* large text only */
+  --neutral-600: #5c5851;
+  --neutral-700: #44403a;
+  --neutral-800: #2e2b27;
+  --neutral-900: #1c1a17;
+
+  /* Secondary — deep sea green (trust: stock, shipping, guarantees) */
+  --sea-100: #e3f0eb;
+  --sea-500: #2f6d5c;
+  --sea-700: #1e4a3e;
+
+  /* Semantic */
+  --success: #1e7d46;
+  --success-bg: #e7f4ec;
+  --success-text: #166534;
+  --warning: #f59e0b;
+  --warning-text: #b45309;
+  --error: #c21e3f;
+  --error-bg: #fce9ec;
+  --error-text: #a61635;
+  --info: #1d6fb8;
+  --info-bg: #e8f1fa;
+  --info-text: #155a96;
+
+  /* Component tokens */
   --bg: #ffffff;
-  --bg-soft: #f7f7f5;
-  --text: #16161a;
-  --text-soft: #6b7075;
-  --border: #e6e6e3;
-  --accent: #2f5d50;
-  --accent-hover: #254a40;
-  --accent-soft: #eaf1ee;
-  --danger: #b3402e;
-  --warn-bg: #fdf3e0;
-  --ok-bg: #e8f3ec;
+  --bg-soft: var(--neutral-50);
+  --text: var(--neutral-900);
+  --text-soft: var(--neutral-600);
+  --border: var(--neutral-200);
+  --accent: var(--coral-700);
+  --accent-hover: var(--coral-800);
+  --accent-soft: var(--coral-50);
+  --danger: var(--error);
+  --warn-bg: #fef3e2;
+  --ok-bg: var(--success-bg);
   --radius: 10px;
-  --shadow: 0 1px 3px rgba(20, 20, 20, 0.06);
+  --shadow: 0 1px 3px rgba(28, 26, 23, 0.06);
 }
 
 * {
@@ -99,7 +143,7 @@ img, video {
   color: var(--danger);
   border-color: var(--border);
 }
-.btn-danger:hover:not(:disabled) { background: #faf0ee; border-color: var(--danger); }
+.btn-danger:hover:not(:disabled) { background: var(--error-bg); border-color: var(--danger); }
 
 .btn-sm { padding: 0.3rem 0.7rem; font-size: 0.88rem; border-radius: 8px; }
 
@@ -170,9 +214,9 @@ textarea { resize: vertical; min-height: 110px; }
 }
 
 .badge-accent { background: var(--accent-soft); color: var(--accent); }
-.badge-ok { background: var(--ok-bg); color: #1e6b3c; }
-.badge-warn { background: var(--warn-bg); color: #8a5a12; }
-.badge-danger { background: #faeae7; color: var(--danger); }
+.badge-ok { background: var(--ok-bg); color: var(--success-text); }
+.badge-warn { background: var(--warn-bg); color: var(--warning-text); }
+.badge-danger { background: var(--error-bg); color: var(--error-text); }
 
 /* --- Alerts & empty states --- */
 .alert {
@@ -181,8 +225,8 @@ textarea { resize: vertical; min-height: 110px; }
   border: 1px solid var(--border);
   margin-bottom: 1rem;
 }
-.alert-error { background: #faeae7; border-color: #eccfc8; color: var(--danger); }
-.alert-info { background: var(--accent-soft); border-color: #d3e2dc; color: var(--accent); }
+.alert-error { background: var(--error-bg); border-color: #f2c9d1; color: var(--error-text); }
+.alert-info { background: var(--accent-soft); border-color: var(--coral-100); color: var(--accent); }
 
 .empty {
   text-align: center;

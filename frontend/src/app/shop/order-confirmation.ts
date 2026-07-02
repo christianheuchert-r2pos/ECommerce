@@ -67,9 +67,9 @@ import { Order } from '../core/models';
       display: flex; align-items: center; justify-content: center;
       font-size: 1.8rem; margin: 0 auto 1.25rem;
     }
-    .mark.ok { background: var(--ok-bg); color: #1e6b3c; }
-    .mark.pending { background: var(--warn-bg); color: #8a5a12; }
-    .mark.bad { background: #faeae7; color: var(--danger); }
+    .mark.ok { background: var(--ok-bg); color: var(--success-text); }
+    .mark.pending { background: var(--warn-bg); color: var(--warning-text); }
+    .mark.bad { background: var(--error-bg); color: var(--error-text); }
     .order-card { text-align: left; padding: 1.25rem; margin: 1.5rem 0; }
     .row { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.4rem; }
     .head { margin-bottom: 0.75rem; }
